@@ -9,3 +9,7 @@
 🎯 Mein Ziel ist es, als Softwareentwicklerin in Deutschland zu arbeiten.
 
 ✨ Ich bin motiviert, Neues zu lernen und mich weiterzuentwickeln!
+
+
+Markdown
+![My Picture](OIP.webp)
