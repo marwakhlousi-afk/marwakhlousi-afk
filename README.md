@@ -11,5 +11,5 @@
 ✨ Ich bin motiviert, Neues zu lernen und mich weiterzuentwickeln!
 
 
-Markdown
+
 ![My Picture](OIP.webp)
